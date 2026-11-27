@@ -5,7 +5,7 @@ import type { ChangeEvent } from "react";
 import { useRouter } from "next/navigation";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import * as Yup from "yup";
-import { createNote } from "@/lib/api/notes";
+import { createNote } from "@/lib/api";
 import { useNoteStore } from "@/lib/store/noteStore";
 import { NOTE_TAGS } from "@/types/note";
 import type { NewNote } from "@/types/note";
