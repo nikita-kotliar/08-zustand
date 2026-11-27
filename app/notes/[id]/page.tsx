@@ -6,7 +6,7 @@ import {
 } from "@tanstack/react-query";
 import { fetchNoteById } from "@/lib/api/notes";
 import { OG_IMAGE, SITE_URL } from "@/lib/constants";
-import NoteDetailsClient from "../NoteDetails.client";
+import NoteDetailsClient from "./NoteDetails.client";
 
 interface NoteDetailsProps {
   params: Promise<{ id: string }>;
